@@ -1,0 +1,5 @@
+{
+  "provider": "openai",
+  "openai_base_url": "https://text.pollinations.ai/openai",
+  "model": "openai"
+}
